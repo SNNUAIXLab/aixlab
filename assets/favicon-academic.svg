@@ -1,1 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#f0f7fc"/><path d="m16 15 32 34M48 15 16 49" stroke="#0066b3" stroke-width="7"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="-60 -4 120 120" role="img" aria-labelledby="icon-title icon-desc">
+  <title id="icon-title">AIxLab</title>
+  <desc id="icon-desc">深蓝盾形与青蓝 X，中心菱形留白表达可验证性。浏览器小图标保留四个端点节点，省略辅助连线和隐层节点。</desc>
+  <defs>
+    <mask id="verification-window" maskUnits="userSpaceOnUse" x="-40" y="20" width="80" height="76">
+      <rect x="-40" y="20" width="80" height="76" fill="white" />
+      <path d="M0 50.7 5.3 56 0 61.3-5.3 56Z" fill="black" />
+    </mask>
+  </defs>
+
+  <g id="security-boundary" fill="none" stroke="#17344B" stroke-width="2.8" stroke-linejoin="round">
+    <path d="M0 0 50 21.4V54C50 79 31 97 0 112-31 97-50 79-50 54V21.4Z" />
+  </g>
+
+  <g id="intelligence-and-security-X" fill="none" stroke-width="9.2" stroke-linecap="butt" mask="url(#verification-window)">
+    <path id="security-band" d="M-26.40169944 34 26.40169944 78" stroke="#17344B" />
+    <path id="intelligence-band" d="M-26.40169944 78 26.40169944 34" stroke="#28A9C6" />
+  </g>
+
+  <g id="input-and-output-neurons" fill="white" stroke-width="2.2">
+    <circle id="input-upper" cx="-26.40169944" cy="34" r="3.4" stroke="#17344B" />
+    <circle id="input-lower" cx="-26.40169944" cy="78" r="3.4" stroke="#28A9C6" />
+    <circle id="output-upper" cx="26.40169944" cy="34" r="3.4" stroke="#28A9C6" />
+    <circle id="output-lower" cx="26.40169944" cy="78" r="3.4" stroke="#17344B" />
+  </g>
+  </svg>

@@ -106,19 +106,4 @@
     }
   });
 
-  const emailButton = document.querySelector('.copy-email');
-  const toast = document.querySelector('#toast');
-  let toastTimer;
-  if (navigator.clipboard && navigator.clipboard.writeText) emailButton.hidden = false;
-  emailButton.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText('lxyang@snnu.edu.cn');
-      toast.textContent = '邮箱已复制';
-    } catch {
-      toast.textContent = '请手动复制：lxyang@snnu.edu.cn';
-    }
-    clearTimeout(toastTimer);
-    toast.hidden = false;
-    toastTimer = setTimeout(() => { toast.hidden = true; }, 3000);
-  });
 })();
