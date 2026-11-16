@@ -30,9 +30,21 @@
 - HiCoCS：IEEE TC 2025；AsyncSC：IEEE INFOCOM 2025；Splicer：IEEE ICDCS 2023。完整标题、作者、论文链接和 BibTeX 从个人主页读取。
 - 五篇代表论文是杨凌霄个人主页所列成果，未声称均在 AIxLab 成立后完成。
 - 页面没有正式学生名册，因此没有把合作者、论文共同作者或课程讲师自动列为实验室成员。
-- 未加入实验室人数、论文总数、引用数、办公室、成立日期、CCF/SCI 评级或未公开的行政隶属信息。
+- 未加入实验室人数、论文总数、引用数、办公室、成立日期、SCI 分区或未公开的行政隶属信息。CCF 标签仅按下列官方目录核验的刊会类别展示。
 - 机构名表示创办人所在学院；未声称 AIxLab 具有另行认定的校级或省级实验室资质。
 
 ## 外部资源
 
 外链沿用个人主页列出的链接及本轮用户指定的实验室 GitHub，未逐一下载论文或视频。当前导师照片为用户提供的学院照片；初版照片 `assets/lingxiao-yang.jpg` 已不在页面引用。当前加载的图片、样式和脚本均为本地文件，不使用 CDN、远程字体或第三方统计。
+
+## CCF 刊会标签（2026-11-16 核验）
+
+按照用户指定的四项分类，实际读取中国计算机学会官方目录，均返回 HTTP 200：
+
+- IEEE TSC（IEEE Transactions on Services Computing）：CCF-A 期刊，软件工程/系统软件/程序设计语言目录：<https://www.ccf.org.cn/Academic_Evaluation/TCSE_SS_PDL/>。
+- IEEE INFOCOM：CCF-A 会议，计算机网络目录：<https://www.ccf.org.cn/Academic_Evaluation/CN/>。
+- IEEE TC（IEEE Transactions on Computers）：CCF-A 期刊；IEEE ICDCS：CCF-B 会议，计算机体系结构/并行与分布计算/存储系统目录：<https://www.ccf.org.cn/Academic_Evaluation/ARCH_DCP_SS/>。
+
+标签表示刊会目录分类，不表示对单篇论文的质量评级。NSS 仅沿用现有 Best Paper Award 标签，本轮未新增其 CCF 标签。
+
+2026-11-16 用户提供《中国计算机学会推荐国际学术会议和期刊目录第七版（2026年3月更新）》PDF，原样保存为 `assets/20261116_CCF推荐目录第七版_202603.pdf`，在代表论文标题右侧以“CCF 推荐目录”链接展示。复制后 SHA-256 与用户原文件一致。

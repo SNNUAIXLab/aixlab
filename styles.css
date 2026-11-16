@@ -36,7 +36,10 @@ strong { font-weight: 700; }
 .header-inner { max-width: var(--page-width); min-height: 68px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
 .brand { color: var(--heading); font-size: 23px; font-weight: 700; letter-spacing: -.6px; white-space: nowrap; }
 .brand:hover { color: var(--heading); text-decoration: none; }
-.brand-x { color: var(--blue); }
+.brand-mark { width: 96px; height: auto; }
+.about-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 12px; }
+.about-heading .inline-subtitle { margin-left: 0; }
+.intro-wordmark { width: 146px; height: auto; }
 .primary-nav { display: flex; align-items: center; gap: 27px; }
 .primary-nav a { padding: 22px 0 20px; color: #535b65; font-size: 14px; line-height: 25px; border-bottom: 2px solid transparent; white-space: nowrap; }
 .primary-nav a:hover { color: var(--blue); text-decoration: none; }
@@ -98,7 +101,7 @@ h1 { margin-bottom: 18px; font-size: 32px; letter-spacing: -.5px; }
 .pub-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin-bottom: 6px; font-size: 11px; line-height: 1.7; }
 .venue { color: var(--blue-dark); font-weight: 700; }
 .pub-year { color: #73808a; }
-.award { padding: 1px 7px; background: #fff8e6; border: 1px solid #eee0b5; border-radius: 3px; color: #856218; font-size: 10px; }
+.publication-badge { padding: 1px 7px; background: #fff8e6; border: 1px solid #eee0b5; border-radius: 3px; color: #856218; font-size: 10px; }
 .pub-title { margin: 0 0 7px; color: var(--blue-dark); font-size: 16px; font-weight: 700; line-height: 1.6; }
 .pub-title a { color: inherit; }
 .pub-authors { margin-bottom: 8px; color: #6c747d; font-size: 12px; line-height: 1.8; }
@@ -201,6 +204,7 @@ h1 { margin-bottom: 18px; font-size: 32px; letter-spacing: -.5px; }
   .sidebar { column-gap: 17px; }
   h1 { font-size: 28px; margin-bottom: 14px; }
   .inline-subtitle { margin-left: 8px; font-size: 18px; }
+  .intro-wordmark { width: 128px; }
   .intro-kicker { font-size: 11px; letter-spacing: .04em; }
   .lead { font-size: 15px; }
   .welcome-note { padding: 10px 12px; font-size: 13px; }
