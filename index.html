@@ -3,18 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AIxLab（爱可思实验室）以人工智能安全为主要研究方向，连接可信数据交互与区块链系统研究，面向开放协作场景中的可信智能。">
+  <meta name="description" content="陕西师范大学爱可思实验室（AIxLab）开展计算机视觉、自然语言处理与多模态学习的应用及安全研究，研究可信数据交互与区块链系统，探索 Crypto for AI。">
+  <link rel="canonical" href="https://snnuaixlab.github.io/aixlab/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://snnuaixlab.github.io/aixlab/">
+  <meta property="og:title" content="AIxLab 爱可思实验室 · 陕西师范大学">
+  <meta property="og:description" content="探索智能，守护可信。了解我们的研究问题、代表成果与加入方式。">
+  <meta property="og:image" content="https://snnuaixlab.github.io/aixlab/assets/share.png">
+  <meta property="og:image:alt" content="AIxLab 爱可思实验室">
+  <script>try { if (localStorage.getItem('aixlab-theme') === 'dark') document.documentElement.dataset.theme = 'dark'; } catch {}</script>
   <meta name="theme-color" content="#ffffff">
   <title>AIxLab 爱可思实验室</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon-academic.svg">
-  <link rel="stylesheet" href="styles.css?v=20261116-brand">
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261229">
+  <script src="app.js?v=20261229" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="#about" aria-label="AIxLab 爱可思实验室首页"><img class="brand-mark" src="assets/aixlab-wordmark.svg?v=20261116" alt="AIxLab" width="664" height="144"></a>
+      <button hidden id="theme" type="button" aria-label="深色模式"><svg viewBox="0 0 24 24" width="19" height="19" stroke="currentColor" fill="none" stroke-width="1.7" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/><g><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g></svg></button>
       <button class="menu-toggle" type="button" aria-label="展开导航" aria-controls="primary-nav" aria-expanded="false"><span></span><span></span><span></span></button>
       <nav class="primary-nav" id="primary-nav" aria-label="主导航">
         <a href="#about" class="active" aria-current="location">关于我们</a>
@@ -22,6 +31,7 @@
         <a href="#news">最新动态</a>
         <a href="#publications">代表论文</a>
         <a href="#team">团队</a>
+        <a href="#resources">开源与学习</a>
         <a href="#join">加入我们</a>
       </nav>
     </div>
@@ -35,7 +45,7 @@
       <p class="affiliation">陕西师范大学<br>人工智能与计算机学院</p>
       <ul class="sidebar-links">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>中国 · 西安</span></li>
-        <li><a href="https://scholar.google.com/citations?user=NQ0z_lgAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v6c4 3 8 3 12 0v-6M22 9v7"/></svg><span>Google Scholar</span></a></li>
+        <li><a href="https://scholar.google.com/citations?user=NQ0z_lgAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5-10-5Zm4 2v6c4 3 8 3 12 0v-6M22 9v7"/></svg><span>负责人 Google Scholar</span></a></li>
         <li><a href="https://github.com/SNNUAIXLab" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-16-2 20"/></svg><span>GitHub · AIxLab</span></a></li>
       </ul>
       <div class="sidebar-note"><span class="sidebar-note-label">THE X IN AIxLab</span><p>多模态 · 未知探索 · 未来智能</p></div>
@@ -45,19 +55,30 @@
       <section class="content-section" id="about" aria-labelledby="about-title">
         <p class="intro-kicker">Artificial Intelligence eXtended</p>
         <h1 id="about-title" class="about-heading"><img class="intro-wordmark" src="assets/aixlab-wordmark.svg?v=20261116" alt="AIxLab" width="664" height="144"><span class="inline-subtitle">爱可思实验室</span></h1>
+        <p class="mobile-info">陕西师范大学 · 人工智能与计算机学院<br><a href="https://scholar.google.com/citations?user=NQ0z_lgAAAAJ&amp;hl=zh-CN">负责人 Google Scholar</a>　<a href="https://github.com/SNNUAIXLab">GitHub · AIxLab</a></p>
         <p class="lead">探索智能，守护可信。</p>
-        <p>AIxLab 由杨凌霄博士创办。我们以<strong>人工智能安全</strong>为主要研究方向，面向大模型、多模态与智能体应用中的安全与可信问题。围绕<strong>模型安全、数据可信与高效协作</strong>，将可信数据交互与区块链系统研究相连接，探索开放协作环境中的可信智能。</p>
-        <p>“X”代表多模态、未知探索与未来智能。我们也通过 <a href="#team">Academic Bridge 科研小组</a>，与同学们一起学习计算机视觉、自然语言处理和多模态学习，将想法做成可以交流、验证的研究。</p>
-        <p class="welcome-note">欢迎有意申请硕士研究生的同学，以及希望参与科研的本科生<a href="#join">与我们联系 →</a></p>
+        <p>AIxLab 由<a href="#team">杨凌霄</a>博士创办，依托陕西师范大学人工智能与计算机学院开展研究。我们在<strong>计算机视觉（CV）、自然语言处理（NLP）和多模态学习</strong>三个方向开展应用研究，同时从各自的实际应用中发现安全问题，研究其成因与防护方法。</p>
+        <p>在跨链数据交换与区块链系统研究的基础上，我们正在探索 <a href="#crypto-for-ai">Crypto for AI</a>：一方面，研究如何利用区块链支持智能体之间的可信计费与安全结算；另一方面，探索如何运用新型密码学技术应对 AI 系统当前及未来的安全挑战。</p>
+        <p class="welcome-note">加入我们　<a href="#masters">硕士研究生申请 →</a>　<a href="#undergrad">本科生科研实践 →</a></p>
       </section>
 
       <section class="content-section" id="research" aria-labelledby="research-title">
         <div class="section-heading"><h2 id="research-title">研究方向 <span class="section-en">Research</span></h2></div>
-        <p class="research-overview">当智能应用从单个模型走向多方协作，数据需要跨域流转，模型需要调用外部信息，参与方也需要建立信任。我们围绕一个共同问题开展研究：<strong>如何让智能在开放协作中安全、可信地运行？</strong></p>
+
         <div class="research-grid">
-          <article class="research-item"><span class="research-number">01</span><h3>人工智能安全</h3><p>关注视觉、语言与多模态模型的安全性，探索大模型和智能体应用中的交互风险。从智能应用需求出发，研究模型、数据与协作过程中的安全问题。</p><p class="topic-list">模型安全 / 多模态 / 智能体</p></article>
-          <article class="research-item"><span class="research-number">02</span><h3>可信数据交互</h3><p>研究跨链、多域环境下的数据交换与状态同步，关注数据来源、流转过程与使用约束的可验证性。连接数据供给与智能应用，为多方协作提供可信的数据交互机制。</p><p class="topic-list">跨域数据 / 状态同步 / 密码学</p></article>
-          <article class="research-item"><span class="research-number">03</span><h3>区块链可扩展性与安全</h3><p>研究支付通道网络路由、跨分片交易处理等性能与安全问题。在这些积累上，探索可验证记录与高效协作机制，支撑可信数据流通及多方智能协作。</p><p class="topic-list">Layer 2 / 分片 / 可验证协作</p></article>
+          <article class="research-item" id="ai-security">
+            <h3><span>01</span> 人工智能应用与安全 <small>当前重点</small></h3>
+            <p><strong>计算机视觉（CV）</strong> 如何提升目标检测的准确性，并让模型在图像受到干扰时仍能识别目标？</p>
+            <p><strong>自然语言处理（NLP）</strong> 如何让模型生成有用的回答，同时避免泄露敏感信息？</p>
+            <p><strong>多模态学习</strong> 在视觉问答中，模型如何综合图像与文本，识别可能误导判断的图文组合？</p>
+          </article>
+          <article class="research-item" id="crypto-for-ai">
+            <h3><span>02</span> Crypto for AI <small>探索方向</small></h3>
+            <p><strong><span lang="en">Cryptoeconomics</span>（加密经济学）</strong><br>智能体相互调用服务时，双方如何核验用量与费用，并以低成本安全完成高频小额支付？</p>
+            <p><strong><span lang="en">Cryptography</span>（密码学）</strong><br>如何在不泄露参数的前提下验证模型推理过程？面向 AI 系统的新安全需求，能否设计新的密码原语？</p>
+          </article>
+          <article class="research-item" id="trusted-data"><h3><span>03</span> 可信数据交互 <small>研究积累</small></h3><p>跨域交换数据时，不同系统如何确认彼此的状态？当同步中断时，如何恢复一致的记录？</p><a href="#cross">CROSS</a> · <a href="#acbaas">AC-BaaS</a> · <a href="#asyncsc">AsyncSC</a></article>
+          <article class="research-item" id="blockchain"><h3><span>04</span> 区块链可扩展性与安全 <small>研究积累</small></h3><p>如何并发处理跨分片交易？支付通道网络中，如何选择枢纽和路径，避免路由死锁？</p><a href="#hicocs">HiCoCS</a> · <a href="#splicer">Splicer</a></article>
         </div>
       </section>
 
@@ -73,85 +94,94 @@
       <section class="content-section" id="publications" aria-labelledby="publications-title">
         <div class="section-heading"><h2 id="publications-title">代表论文 <span class="section-en">Selected Publications</span></h2><a class="section-link" href="assets/20261116_CCF推荐目录第七版_202603.pdf" target="_blank" rel="noopener noreferrer">CCF 推荐目录</a></div>
         <div class="publication-toolbar" hidden><div class="filter-buttons" role="group" aria-label="按论文年份筛选"><button class="filter-button active" type="button" data-year="all" aria-pressed="true">全部</button><button class="filter-button" type="button" data-year="2026" aria-pressed="false">2026</button><button class="filter-button" type="button" data-year="2025" aria-pressed="false">2025</button><button class="filter-button" type="button" data-year="2023" aria-pressed="false">2023</button></div><p id="publication-count" aria-live="polite">5 篇代表论文</p></div>
-        <div id="publication-list"><article class="publication" data-year="2026">
+        <div id="publication-list">
+      <article class="publication" id="cross" data-year="2026">
       <div class="publication-body">
         <div class="pub-meta"><span class="venue">NSS</span><span class="pub-year">2026</span><span class="publication-badge award">Best Paper Award</span></div>
         <h3 class="pub-title">CROSS: Cross-chain Recovery-Oriented State Synchronization</h3>
         <p class="pub-authors"><strong>Lingxiao Yang</strong>, Qixin Xu, Enze Zhang, Lele Zheng.</p>
         <p class="pub-summary">跨链状态同步与恢复。</p>
-        <div class="pub-actions"><a href="https://mp.weixin.qq.com/s/1iO75hsM0fxNDqhgnoqojw" target="_blank" rel="noopener noreferrer">成果详情</a><a href="assets/20261113_NSS最佳论文奖_v01.jpg" target="_blank" rel="noopener noreferrer">获奖证书 ↗</a></div>
+        <div class="pub-actions"><a href="https://mp.weixin.qq.com/s/1iO75hsM0fxNDqhgnoqojw" target="_blank" rel="noopener noreferrer">成果详情</a><a href="assets/20261113_NSS最佳论文奖_v01.jpg" target="_blank" rel="noopener noreferrer">获奖证书 ↗</a> <button type="button" class="text-button" data-bib="cross" aria-haspopup="dialog">BibTeX（会议暂引）</button></div>
       </div>
     </article>
-<article class="publication" data-year="2026">
+<article class="publication" id="acbaas" data-year="2026">
       <div class="publication-body">
         <div class="pub-meta"><span class="venue">IEEE TSC</span><span class="pub-year">2026</span><span class="publication-badge ccf-rank">CCF-A 期刊</span></div>
         <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/document/11314793/" target="_blank" rel="noopener noreferrer">AC-BaaS: An Asynchronous Cross-Blockchain as a Service for the Internet of Things</a></h3>
         <p class="pub-authors"><strong>Lingxiao Yang</strong>, Xuewen Dong, Zhiguo Wan, Sheng Gao, Wei Tong, Yong Yu, Yulong Shen.</p>
         <p class="pub-summary">面向物联网的异步跨链服务与多域数据交互。</p>
-        <div class="pub-actions"><a href="https://ieeexplore.ieee.org/document/11314793/" target="_blank" rel="noopener noreferrer">论文链接</a> <a href="https://github.com/ylx1996/ylx1996.github.io/raw/main/_papers/AC-BaaS_An_Asynchronous_Cross-Blockchain_as_a_Service_for_the_Internet_of_Things.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <button type="button" class="text-button" data-bib="acbaas" aria-haspopup="dialog">BibTeX</button></div>
+        <div class="pub-actions"><a href="https://ieeexplore.ieee.org/document/11314793/" target="_blank" rel="noopener noreferrer">论文链接</a> <a href="https://ylx1996.github.io/_papers/AC-BaaS_An_Asynchronous_Cross-Blockchain_as_a_Service_for_the_Internet_of_Things.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <button type="button" class="text-button" data-bib="acbaas" aria-haspopup="dialog">BibTeX</button></div>
       </div>
     </article>
-<article class="publication" data-year="2025">
+<article class="publication" id="asyncsc" data-year="2025">
       <div class="publication-body">
         <div class="pub-meta"><span class="venue">IEEE INFOCOM</span><span class="pub-year">2025</span><span class="publication-badge ccf-rank">CCF-A 会议</span></div>
         <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/document/11044780" target="_blank" rel="noopener noreferrer">AsyncSC: An Asynchronous Sidechain for Multi-Domain Data Exchange in Internet of Things</a></h3>
         <p class="pub-authors"><strong>Lingxiao Yang</strong>, Xuewen Dong, Zhiguo Wan, Sheng Gao, Wei Tong, Di Lu, Yulong Shen, Xiaojiang Du.</p>
         <p class="pub-summary">面向异步网络环境的侧链设计与多域数据交换。</p>
-        <div class="pub-actions"><a href="https://ieeexplore.ieee.org/document/11044780" target="_blank" rel="noopener noreferrer">论文链接</a> <a href="https://github.com/ylx1996/ylx1996.github.io/raw/main/_papers/AsyncSC_An_Asynchronous_Sidechain_for_Multi-Domain_Data_Exchange_in_Internet_of_Things.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a href="https://github.com/ylx1996/ylx1996.github.io/raw/main/_PPT/2025infocom-yang.pptx" target="_blank" rel="noopener noreferrer">Slides</a> <button type="button" class="text-button" data-bib="asyncsc" aria-haspopup="dialog">BibTeX</button></div>
+        <div class="pub-actions"><a href="https://ieeexplore.ieee.org/document/11044780" target="_blank" rel="noopener noreferrer">论文链接</a> <a href="https://ylx1996.github.io/_papers/AsyncSC_An_Asynchronous_Sidechain_for_Multi-Domain_Data_Exchange_in_Internet_of_Things.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a href="https://ylx1996.github.io/_PPT/2025infocom-yang.pptx" target="_blank" rel="noopener noreferrer">Slides</a> <button type="button" class="text-button" data-bib="asyncsc" aria-haspopup="dialog">BibTeX</button></div>
       </div>
     </article>
-<article class="publication" data-year="2025">
+<article class="publication" id="hicocs" data-year="2025">
       <div class="publication-body">
         <div class="pub-meta"><span class="venue">IEEE TC</span><span class="pub-year">2025</span><span class="publication-badge ccf-rank">CCF-A 期刊</span></div>
         <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/10949782/" target="_blank" rel="noopener noreferrer">HiCoCS: High Concurrency Cross-Sharding on Permissioned Blockchains</a></h3>
         <p class="pub-authors"><strong>Lingxiao Yang</strong>, Xuewen Dong, Zhiguo Wan, Di Lu, Yushu Zhang, Yulong Shen.</p>
         <p class="pub-summary">面向联盟链的高并发跨分片交易处理。</p>
-        <div class="pub-actions"><a href="https://ieeexplore.ieee.org/abstract/document/10949782/" target="_blank" rel="noopener noreferrer">论文链接</a> <a href="https://github.com/ylx1996/ylx1996.github.io/raw/main/_papers/HiCoCS_High_Concurrency_Cross-Sharding_on_Permissioned_Blockchains.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a href="https://github.com/ylx1996/ylx1996.github.io/raw/main/_PPT/TC25-Intro.pptx" target="_blank" rel="noopener noreferrer">Slides</a> <button type="button" class="text-button" data-bib="hicocs" aria-haspopup="dialog">BibTeX</button></div>
+        <div class="pub-actions"><a href="https://ieeexplore.ieee.org/abstract/document/10949782/" target="_blank" rel="noopener noreferrer">论文链接</a> <a href="https://ylx1996.github.io/_papers/HiCoCS_High_Concurrency_Cross-Sharding_on_Permissioned_Blockchains.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a href="https://ylx1996.github.io/_PPT/TC25-Intro.pptx" target="_blank" rel="noopener noreferrer">Slides</a> <button type="button" class="text-button" data-bib="hicocs" aria-haspopup="dialog">BibTeX</button></div>
       </div>
     </article>
-<article class="publication" data-year="2023">
+<article class="publication" id="splicer" data-year="2023">
       <div class="publication-body">
         <div class="pub-meta"><span class="venue">IEEE ICDCS</span><span class="pub-year">2023</span><span class="publication-badge ccf-rank">CCF-B 会议</span></div>
         <h3 class="pub-title"><a href="https://ieeexplore.ieee.org/document/10272518" target="_blank" rel="noopener noreferrer">Optimal Hub Placement and Deadlock-Free Routing for Payment Channel Network Scalability</a></h3>
         <p class="pub-authors"><strong>Lingxiao Yang</strong>, Xuewen Dong, Sheng Gao, Qiang Qu, Xiaodong Zhang, Wensheng Tian, Yulong Shen.</p>
         <p class="pub-summary">支付通道网络中的枢纽部署、负载均衡与无死锁路由。</p>
-        <div class="pub-actions"><a href="https://ieeexplore.ieee.org/document/10272518" target="_blank" rel="noopener noreferrer">论文链接</a> <a href="https://github.com/ylx1996/ylx1996.github.io/raw/main/_papers/Optimal_Hub_Placement_and_Deadlock-Free_Routing_for_Payment_Channel_Network_Scalability.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a href="https://github.com/ylx1996/ylx1996.github.io/raw/main/_PPT/230720icdcs-slide-yang.pptx" target="_blank" rel="noopener noreferrer">Slides</a> <button type="button" class="text-button" data-bib="splicer" aria-haspopup="dialog">BibTeX</button></div>
+        <div class="pub-actions"><a href="https://ieeexplore.ieee.org/document/10272518" target="_blank" rel="noopener noreferrer">论文链接</a> <a href="https://ylx1996.github.io/_papers/Optimal_Hub_Placement_and_Deadlock-Free_Routing_for_Payment_Channel_Network_Scalability.pdf" target="_blank" rel="noopener noreferrer">PDF</a> <a href="https://ylx1996.github.io/_PPT/230720icdcs-slide-yang.pptx" target="_blank" rel="noopener noreferrer">Slides</a> <button type="button" class="text-button" data-bib="splicer" aria-haspopup="dialog">BibTeX</button></div>
       </div>
     </article></div>
         <noscript><p>论文已完整展示。启用 JavaScript 后可按年份筛选并查看 BibTeX 引用。</p></noscript>
+        <a href="https://ylx1996.github.io/#-publications">负责人论文主页与完整列表入口 ↗</a>　<a href="https://ylx1996.github.io/bibliography/">完整 BibTeX ↗</a>
       </section>
 
       <section class="content-section" id="team" aria-labelledby="team-title">
         <div class="section-heading"><h2 id="team-title">导师与团队 <span class="section-en">People</span></h2></div>
         <div class="profile-layout">
-          <img class="profile-photo" src="assets/20261113_杨凌霄学院照_v02.jpg" alt="杨凌霄 Lingxiao Yang" width="1200" height="1600" loading="lazy" decoding="async">
+          <img class="profile-photo" src="assets/portrait.webp" alt="杨凌霄 Lingxiao Yang" width="360" height="480" loading="lazy" decoding="async">
           <div class="profile-description"><h3>杨凌霄 <span>Lingxiao Yang</span></h3><p class="profile-role">AIxLab 创办人 · 硕士研究生导师</p><p>陕西师范大学人工智能与计算机学院。本、硕、博均毕业于西安电子科技大学计算机科学与技术学院。研究领域包括人工智能安全、数据安全、密码学与区块链技术。</p><div class="pub-actions"><a href="https://ylx1996.github.io/" target="_blank" rel="noopener noreferrer">个人主页</a><a href="https://ccs.snnu.edu.cn/info/1018/85031.htm" target="_blank" rel="noopener noreferrer">学院主页</a><a href="https://dblp.org/pid/56/7126.html" target="_blank" rel="noopener noreferrer">DBLP</a><a href="https://orcid.org/0000-0002-9934-8714" target="_blank" rel="noopener noreferrer">ORCID</a></div></div>
         </div>
-        <div class="team-connections" aria-label="学术经历与所在团队">
+        <div class="bridge-block" id="bridge"><h3>Academic Bridge 科研小组</h3><p>杨凌霄与陕西师范大学本科生共同建立了这个小组。我们通过课程、论文阅读和组会交流，学习计算机视觉、自然语言处理与多模态学习，也讨论区块链与网络安全。</p><p>课程与开源贡献：<a href="#python-course">张恩泽 · Python 课程</a>　<a href="#nodeshell">许齐鑫 · NodeShell</a></p></div>
+        <details class="connections"><summary>学术经历与所在团队</summary>        <div class="team-connections" aria-label="学术经历与所在团队">
           <article class="team-connection"><p class="team-stage">博士阶段所在团队</p><h3><a href="https://web.xidian.edu.cn/ylshen/" target="_blank" rel="noopener noreferrer">沈玉龙教授团队 ↗</a></h3><p>国家级人才（CJ），西安电子科技大学“华山学者”领军教授、博士生导师，陕西省网络与系统安全重点实验室主任。主要研究下一代网络安全、云计算与数据安全。</p></article>
           <article class="team-connection"><p class="team-stage">目前所在团队</p><h3><a href="https://ccs.snnu.edu.cn/info/1016/2301.htm" target="_blank" rel="noopener noreferrer">禹勇教授团队 ↗</a></h3><p>IEEE Fellow、中央网信办网信创新人才，陕西师范大学教授、博士生导师。主要研究公钥密码、人工智能安全与区块链安全。</p></article>
         </div>
-        <div class="bridge-block"><h3>Academic Bridge 科研小组</h3><p>由杨凌霄与陕西师范大学本科生共同建立。小组主要关注计算机视觉、自然语言处理与多模态学习，也涉及 Web3、区块链与网络安全。通过课程、论文阅读和组会交流，开展科研学习与实践。</p><a href="#resources">查看课程与组会资料 →</a></div>
+        </details>
       </section>
 
       <section class="content-section" id="resources" aria-labelledby="resources-title">
         <div class="section-heading"><h2 id="resources-title">开源与学习 <span class="section-en">Open Source & Learning</span></h2></div>
         <div class="resource-list">
-          <article class="resource-item"><div class="resource-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-16-2 20"/></svg></div><div><h3>NodeShell</h3><p>AIxLab 开发的跨平台 SSH 与 Shell 工具，支持终端会话、SFTP 文件传输与远程主机管理。</p><p class="resource-author">工具作者：<a href="https://azurelandin.github.io/personal_CV/" target="_blank" rel="noopener noreferrer">Qixin Xu（许齐鑫）</a></p><div class="pub-actions"><a href="https://github.com/AzureLandin/NodeShell" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></article>
-          <article class="resource-item"><div class="resource-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5C8 2 4 3 2 4v15c4-2 7-1 10 1m0-15c4-3 8-2 10-1v15c-4-2-7-1-10 1V5Z"/></svg></div><div><h3>Python 入门与编程实践</h3><p>Academic Bridge 课程 · 主讲：张恩泽（Enze Zhang）。</p><div class="pub-actions"><a href="https://zhangenze-1307536272.cos.ap-guangzhou.myqcloud.com/html/python-lesson/index.html" target="_blank" rel="noopener noreferrer">课程主页 ↗</a><a href="https://space.bilibili.com/517816382/lists?sid=6555063&amp;spm_id_from=333.788.0.0" target="_blank" rel="noopener noreferrer">bilibili ↗</a></div></div></article>
-          <article class="resource-item"><div class="resource-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M2 21v-3a7 7 0 0 1 14 0v3M16 4a3 3 0 0 1 0 6m3 11v-3a7 7 0 0 0-2-5"/></svg></div><div><h3>组会资料</h3><p>科研学习、论文阅读与交流分享。</p><div class="pub-actions"><a href="https://github.com/ylx1996/ylx1996.github.io/blob/main/_meetings/20251012.pdf" target="_blank" rel="noopener noreferrer">启动会</a><a href="https://github.com/ylx1996/ylx1996.github.io/blob/main/_meetings/20251024.pdf" target="_blank" rel="noopener noreferrer">学术论文的阅读、思考与呈现</a></div></div></article>
+          <article id="nodeshell" class="resource-item"><div class="resource-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-16-2 20"/></svg></div><div><h3>NodeShell</h3><p>AIxLab 开发的跨平台 SSH 与 Shell 工具，支持终端会话、SFTP 文件传输与远程主机管理。</p><p class="resource-author">工具作者：<a href="https://azurelandin.github.io/personal_CV/" target="_blank" rel="noopener noreferrer">Qixin Xu（许齐鑫）</a></p><div class="pub-actions"><a href="https://github.com/AzureLandin/NodeShell" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></div></article>
+          <article id="python-course" class="resource-item"><div class="resource-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5C8 2 4 3 2 4v15c4-2 7-1 10 1m0-15c4-3 8-2 10-1v15c-4-2-7-1-10 1V5Z"/></svg></div><div><h3>Python 入门与编程实践</h3><p>Academic Bridge 课程 · 主讲：张恩泽（Enze Zhang）。</p><div class="pub-actions"><a href="https://zhangenze-1307536272.cos.ap-guangzhou.myqcloud.com/html/python-lesson/index.html" target="_blank" rel="noopener noreferrer">课程主页 ↗</a><a href="https://space.bilibili.com/517816382/lists?sid=6555063&amp;spm_id_from=333.788.0.0" target="_blank" rel="noopener noreferrer">bilibili ↗</a></div></div></article>
+          <article class="resource-item"><div class="resource-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="3"/><path d="M2 21v-3a7 7 0 0 1 14 0v3M16 4a3 3 0 0 1 0 6m3 11v-3a7 7 0 0 0-2-5"/></svg></div><div><h3>组会资料</h3><p>科研学习、论文阅读与交流分享。</p><div class="pub-actions"><a href="https://ylx1996.github.io/_meetings/20251012.pdf" target="_blank" rel="noopener noreferrer">启动会</a><a href="https://ylx1996.github.io/_meetings/20251024.pdf" target="_blank" rel="noopener noreferrer">学术论文的阅读、思考与呈现</a></div></div></article>
         </div>
       </section>
 
       <section class="content-section" id="join" aria-labelledby="join-title">
         <div class="section-heading"><h2 id="join-title">加入我们 <span class="section-en">Join Us</span></h2></div>
-        <div class="join-block"><h3>从一个感兴趣的问题开始。</h3><p>我们欢迎有意申请硕士研究生的同学，也欢迎希望参与科研的本科生。对人工智能安全、多模态学习、数据安全或区块链方向感兴趣，都可以联系交流。</p><p>来信时可简要介绍你的学习经历、研究兴趣，以及做过的项目或代码。</p><span class="private-email">lxyang [AT] snnu.edu.cn</span></div>
+        <div class="join-block">
+          <h3 id="masters">硕士研究生申请</h3>
+          <p>欢迎对计算机视觉、自然语言处理、多模态学习及其安全问题感兴趣的同学联系，也欢迎关注可信数据交互与区块链的同学。来信请介绍你的学习背景、希望研究的问题，以及与之相关的项目、论文或代码。</p>
+          <h3 id="undergrad">本科生科研实践</h3>
+          <p>可以从 <a href="#bridge">Academic Bridge</a> 的<a href="#resources">入门课程和组会资料</a>开始。来信时告诉我们你学过什么、尝试过什么，以及最想弄明白的一个问题。</p>
+          <span class="private-email">lxyang [AT] snnu.edu.cn</span>
+        </div>
       </section>
     </main>
   </div>
 
   <footer class="site-footer"><div class="footer-inner"><span>© 2026 AIxLab · 爱可思实验室</span><span>Artificial Intelligence eXtended <a href="#about" class="back-to-top">回到顶部 ↑</a></span></div></footer>
-  <dialog class="bib-dialog" aria-labelledby="bib-dialog-title"><div class="dialog-header"><h2 id="bib-dialog-title">BibTeX 引用</h2><button type="button" class="dialog-close" aria-label="关闭引用窗口">×</button></div><p id="bib-paper-title"></p><pre id="bib-content" tabindex="0"></pre><div class="dialog-footer"><button type="button" id="copy-bib">复制 BibTeX</button><span class="copy-status" aria-live="polite"></span></div></dialog>
-  <script id="bib-data" type="application/json">{"acbaas": {"title": "AC-BaaS: An Asynchronous Cross-Blockchain as a Service for the Internet of Things", "bibtex": "@ARTICLE{yang2025acbaas, title = {AC-BaaS: An Asynchronous Cross-Blockchain as a Service for the Internet of Things}, author = {Yang, Lingxiao and Dong, Xuewen and Wan, Zhiguo and Gao, Sheng and Tong, Wei and Yu, Yong and Shen, Yulong}, journal = {IEEE Transactions on Services Computing (TSC)}, volume = {19}, number = {1}, pages = {86-99}, year = {2026}, organization = {IEEE}}"}, "asyncsc": {"title": "AsyncSC: An Asynchronous Sidechain for Multi-Domain Data Exchange in Internet of Things", "bibtex": "@inproceedings{yang2025asyncsc, title = {Asyncsc: An asynchronous sidechain for multi-domain data exchange in internet of things}, author = {Yang, Lingxiao and Dong, Xuewen and Wan, Zhiguo and Gao, Sheng and Tong, Wei and Lu, Di and Shen, Yulong and Du, Xiaojiang}, booktitle = {IEEE INFOCOM 2025-IEEE Conference on Computer Communications}, pages = {1--10}, year = {2025}, organization = {IEEE}}"}, "hicocs": {"title": "HiCoCS: High Concurrency Cross-Sharding on Permissioned Blockchains", "bibtex": "@article{yang2025hicocs, title = {HiCoCS: High Concurrency Cross-Sharding on Permissioned Blockchains}, author = {Yang, Lingxiao and Dong, Xuewen and Wan, Zhiguo and Lu, Di and Zhang, Yushu and Shen, Yulong}, journal = {IEEE Transactions on Computers (TC)}, volume = {74}, number = {7}, pages = {2168-2182}, year = {2025}, organization = {IEEE}}"}, "splicer": {"title": "Optimal Hub Placement and Deadlock-Free Routing for Payment Channel Network Scalability", "bibtex": "@inproceedings{yang2023optimal, author = {Yang, Lingxiao and Dong, Xuewen and Gao, Sheng and Qu, Qiang and Zhang, Xiaodong and Tian, Wensheng and Shen, Yulong}, title = {Optimal Hub Placement and Deadlock-Free Routing for Payment Channel Network Scalability}, booktitle = {2023 IEEE 43rd International Conference on Distributed Computing Systems (ICDCS)}, pages = {692--702}, year = {2023}, organization={IEEE}}"}}</script>
+  <dialog class="bib-dialog" aria-labelledby="bib-dialog-title"><div class="dialog-header"><h2 id="bib-dialog-title">BibTeX 引用</h2><button type="button" class="dialog-close" aria-label="关闭引用窗口">×</button></div><p id="bib-paper-title"></p><p hidden id="provisional">会议暂引：作者根据 NSS 2026 会议信息整理，正式出版信息待核实。</p><pre id="bib-content" tabindex="0"></pre><div class="dialog-footer"><button type="button" id="copy-bib">复制 BibTeX</button><span class="copy-status" aria-live="polite"></span></div></dialog>
+  <script id="bib-data" type="application/json">{"cross": {"title": "CROSS: Cross-chain Recovery-Oriented State Synchronization", "bibtex": "@inproceedings{yang2026cross,\n  author = {Yang, Lingxiao and Xu, Qixin and Zhang, Enze and Zheng, Lele},\n  title = {CROSS: Cross-chain Recovery-Oriented State Synchronization},\n  booktitle = {20th International Conference on Network and System Security (NSS 2026)},\n  year = {2026}\n}"}, "acbaas": {"title": "AC-BaaS: An Asynchronous Cross-Blockchain as a Service for the Internet of Things", "bibtex": "@article{yang2025acbaas,\n  author = {Yang, Lingxiao and Dong, Xuewen and Wan, Zhiguo and Gao, Sheng and Tong, Wei and Yu, Yong and Shen, Yulong},\n  title = {AC-BaaS: An Asynchronous Cross-Blockchain as a Service for the Internet of Things},\n  journal = {IEEE Transactions on Services Computing (TSC)},\n  volume = {19},\n  number = {1},\n  pages = {86--99},\n  year = {2026},\n  organization = {IEEE},\n  doi = {10.1109/tsc.2025.3647639}\n}"}, "asyncsc": {"title": "AsyncSC: An Asynchronous Sidechain for Multi-Domain Data Exchange in Internet of Things", "bibtex": "@inproceedings{yang2025asyncsc,\n  author = {Yang, Lingxiao and Dong, Xuewen and Wan, Zhiguo and Gao, Sheng and Tong, Wei and Lu, Di and Shen, Yulong and Du, Xiaojiang},\n  title = {AsyncSC: An Asynchronous Sidechain for Multi-Domain Data Exchange in Internet of Things},\n  booktitle = {IEEE INFOCOM 2025-IEEE Conference on Computer Communications},\n  pages = {1--10},\n  year = {2025},\n  organization = {IEEE},\n  doi = {10.1109/infocom55648.2025.11044780}\n}"}, "hicocs": {"title": "HiCoCS: High Concurrency Cross-Sharding on Permissioned Blockchains", "bibtex": "@article{yang2025hicocs,\n  author = {Yang, Lingxiao and Dong, Xuewen and Wan, Zhiguo and Lu, Di and Zhang, Yushu and Shen, Yulong},\n  title = {HiCoCS: High Concurrency Cross-Sharding on Permissioned Blockchains},\n  journal = {IEEE Transactions on Computers (TC)},\n  volume = {74},\n  number = {7},\n  pages = {2168--2182},\n  year = {2025},\n  publisher = {IEEE},\n  doi = {10.1109/tc.2025.3558001}\n}"}, "splicer": {"title": "Optimal Hub Placement and Deadlock-Free Routing for Payment Channel Network Scalability", "bibtex": "@inproceedings{yang2023optimal,\n  author = {Yang, Lingxiao and Dong, Xuewen and Gao, Sheng and Qu, Qiang and Zhang, Xiaodong and Tian, Wensheng and Shen, Yulong},\n  title = {Optimal Hub Placement and Deadlock-Free Routing for Payment Channel Network Scalability},\n  booktitle = {2023 IEEE 43rd International Conference on Distributed Computing Systems (ICDCS)},\n  pages = {692--702},\n  year = {2023},\n  organization = {IEEE},\n  doi = {10.1109/icdcs57875.2023.00087}\n}"}}</script>
 </body>
 </html>

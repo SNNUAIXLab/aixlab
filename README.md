@@ -26,7 +26,14 @@ python -m http.server 8765 --bind 127.0.0.1
 - `assets/20261113_NSS最佳论文奖_v01.jpg`：用户提供的 CROSS 最佳论文奖证书原图，点击获奖动态中的“Best Paper Award”或对应论文条目的证书链接查看，不在页面中展示缩略图。
 - `SOURCES.md`：内容来源及发表年份的处理说明。
 
-论文正文直接写在 HTML 中，关闭 JavaScript 也可阅读全部内容。需要新增论文时，复制一条 `.publication`，填写 `data-year`，并同步年份按钮和文末 `#bib-data` 内对应引用。CROSS 未提供的 PDF 和 BibTeX 没有补造。
+论文正文直接写在 HTML 中，关闭 JavaScript 也可阅读全部内容。新增论文时同步 `.publication` 的 `id`、`data-year`、年份按钮、`data-bib` 及 `sync_bib.py` 的 KEYS。发布前从个人主页规范化总库生成静态引用，复核时加 `--check`：
+
+```powershell
+python -B sync_bib.py D:/Y/nut/code-space/ylx1996.github.io/files/lxyang-260205.bib
+python -B sync_bib.py D:/Y/nut/code-space/ylx1996.github.io/files/lxyang-260205.bib --check
+```
+
+这一步在发布前手动执行，不在访客浏览器请求外部总库。CROSS 按作者整理的 NSS 2026 会议信息暂引，核实正式出版后再更新提示与同步检查。动态按新到旧维护，超过 3 条自动折叠。`assets/portrait.webp` 是学院照 v02 的展示缩图；`assets/share.png` 只用于链接分享预览。
 
 ## 部署
 
